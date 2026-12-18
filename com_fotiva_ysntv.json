@@ -7,7 +7,7 @@
     "onesignal_app_id": "6bd309ba-4295-4546-99d9-f0441e9ff652"
   },
   "announcement": {
-    "enabled": true,
+    "enabled": false,
     "id": "welcome-2026-12-04b",
     "type": "card",
     "style": "live",
@@ -285,12 +285,12 @@
     "fallback_network": "levelplay",
     "admob": {
       "enabled": true,
-      "app_id": "ca-app-pub-9786019404931030~7036477677",
-      "banner_id": "ca-app-pub-9786019404931030/8648942248",
-      "interstitial_id": "ca-app-pub-9786019404931030/7335860570",
-      "native_id": "ca-app-pub-9786019404931030/1069835127",
-      "app_open_id": "ca-app-pub-9786019404931030/4107062000",
-      "rewarded_id": "ca-app-pub-9786019404931030/2014864093"
+      "app_id": "ca-app-pub-8787914644651926~8075995751",
+      "banner_id": "ca-app-pub-8787914644651926/9402809614",
+      "interstitial_id": "ca-app-pub-8787914644651926/1262621835",
+      "native_id": "ca-app-pub-8787914644651926/7389046488",
+      "app_open_id": "ca-app-pub-8787914644651926/2837401268",
+      "rewarded_id": "ca-app-pub-8787914644651926/1015209823"
     },
     "max": {
       "enabled": false,
