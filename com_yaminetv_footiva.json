@@ -285,12 +285,12 @@
     "fallback_network": "levelplay",
     "admob": {
       "enabled": true,
-      "app_id": "ca-app-pub-8787914644651926~8075995751",
-      "banner_id": "ca-app-pub-8787914644651926/9402809614",
-      "interstitial_id": "ca-app-pub-8787914644651926/1262621835",
-      "native_id": "ca-app-pub-8787914644651926/7389046488",
-      "app_open_id": "ca-app-pub-8787914644651926/2837401268",
-      "rewarded_id": "ca-app-pub-8787914644651926/1015209823"
+      "app_id": "ca-app-pub-8787914644651926~6095169748",
+      "banner_id": "ca-app-pub-8787914644651926/3561127865",
+      "interstitial_id": "ca-app-pub-8787914644651926/2248046190",
+      "native_id": "ca-app-pub-8787914644651926/5791917411",
+      "app_open_id": "ca-app-pub-8787914644651926/4253117802",
+      "rewarded_id": "ca-app-pub-8787914644651926/7104999087"
     },
     "max": {
       "enabled": false,
