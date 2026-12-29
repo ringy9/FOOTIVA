@@ -1,0 +1,1545 @@
+{
+  "schema": 1,
+  "matchesTitle": "YSN TV",
+  "telegramPopup": {
+    "enabled": false,
+    "version": 1,
+    "showOnce": false,
+    "url": "https://t.me/Ilyas_tv_live",
+    "titleAr": "انضم إلينا على تيليجرام",
+    "titleEn": "Join us on Telegram",
+    "messageAr": "تابع مواعيد المباريات وآخر أخبار كرة القدم على قناتنا.",
+    "messageEn": "Get match schedules and football news on our channel."
+  },
+  "navigation": {
+    "start": "matches",
+    "matches": true,
+    "leagues": true,
+    "liveTv": false,
+    "liveEvents": true,
+    "news": true,
+    "order": ["matches", "leagues", "liveTv", "liveEvents", "news"]
+  },
+  "matchPriority": {
+    "liveFirst": false,
+    "featuredFixtureIds": [],
+    "teams": [
+      {"id": 541, "name": "Real Madrid", "region": "europe"},
+      {"id": 529, "name": "Barcelona", "region": "europe"},
+      {"id": 50, "name": "Manchester City", "region": "europe"},
+      {"id": 40, "name": "Liverpool", "region": "europe"},
+      {"id": 85, "name": "Paris Saint Germain", "region": "europe", "aliases": ["PSG"]},
+      {"id": 157, "name": "Bayern Munich", "region": "europe"},
+      {"id": 42, "name": "Arsenal", "region": "europe"},
+      {"id": 33, "name": "Manchester United", "region": "europe"},
+      {"id": 49, "name": "Chelsea", "region": "europe"},
+      {"id": 530, "name": "Atletico Madrid", "region": "europe"},
+      {"id": 2939, "name": "Al-Nassr", "region": "arab"},
+      {"id": 2932, "name": "Al-Hilal Saudi FC", "region": "arab"},
+      {"id": 505, "name": "Inter", "region": "europe"},
+      {"id": 489, "name": "AC Milan", "region": "europe"},
+      {"id": 496, "name": "Juventus", "region": "europe"},
+      {"id": 1029, "name": "Al Ahly", "region": "arab"},
+      {"id": 2938, "name": "Al-Ittihad FC", "region": "arab"},
+      {"id": 165, "name": "Borussia Dortmund", "region": "europe"},
+      {"id": 968, "name": "Wydad AC", "region": "arab"},
+      {"id": 976, "name": "Raja Casablanca", "region": "arab"},
+      {"id": 2929, "name": "Al-Ahli Jeddah", "region": "arab"},
+      {"id": 1040, "name": "Zamalek SC", "region": "arab"},
+      {"id": 47, "name": "Tottenham", "region": "europe"},
+      {"id": 492, "name": "Napoli", "region": "europe"},
+      {"id": 969, "name": "FAR Rabat", "region": "arab"},
+      {"id": 980, "name": "Esperance Tunis", "region": "arab"},
+      {"id": 962, "name": "RS Berkane", "region": "arab"},
+      {"id": 1036, "name": "Pyramids", "region": "arab"},
+      {"id": 906, "name": "MC Alger", "region": "arab"},
+      {"id": 2865, "name": "Al Ain", "region": "arab"},
+      {"id": 2895, "name": "Al Sadd", "region": "arab"},
+      {"id": 910, "name": "USM Alger", "region": "arab"},
+      {"id": 904, "name": "CR Belouizdad", "region": "arab"},
+      {"name": "JS Kabylie", "region": "arab", "aliases": ["شبيبة القبائل", "JS de Kabylie", "Jeunesse Sportive de Kabylie", "JSK", "شبيبة القبائل الجزائري"]},
+      {"id": 988, "name": "Club Africain", "region": "arab"},
+      {"id": 5237, "name": "Al Hilal Omdurman", "region": "arab"},
+      {"id": 2904, "name": "Al Duhail", "region": "arab"},
+      {"name": "Qadsiah", "region": "arab", "aliases": ["القادسية", "Qadisiyah", "Al Qadsiah", "Al Qadisiyah", "Al Qadsiah FC", "Al Qadisiyah FC", "Al Qadisiyah Al Khobar", "Al Qadsiyah", "Al Qadisiya", "Al Quadisiya", "Al Quadisiya FC", "Al Qadisiya Khobar", "Al Qadsiah Saudi FC", "القادسية السعودي"]},
+      {"id": 990, "name": "Etoile du Sahel", "region": "arab"},
+      {"name": "CS Sfaxien", "region": "arab", "aliases": ["الصفاقسي", "CS Sfax", "Club Sportif Sfaxien", "Sfaxien", "النادي الصفاقسي", "النادي الرياضي الصفاقسي"]},
+      {"id": 1031, "name": "Al Masry", "region": "arab"},
+      {"id": 28571, "name": "Al Shorta", "region": "arab"},
+      {"id": 2897, "name": "Al Rayyan", "region": "arab"},
+      {"id": 2870, "name": "Shabab Al Ahli", "region": "arab"},
+      {"name": "Al Gharafa", "region": "arab", "aliases": ["الغرافة", "Al-Gharafa SC", "Al Gharafa Sports Club", "Al Gharafa Doha", "الغرافة القطري"]},
+      {"id": 2875, "name": "Al Wahda", "region": "arab"},
+      {"name": "Al Wasl", "region": "arab", "aliases": ["الوصل", "Al Wasl FC", "Al Wasl Dubai", "Al-Wasl SC", "الوصل الإماراتي"]},
+      {"name": "Sharjah", "region": "arab", "aliases": ["الشارقة", "Al Sharjah", "Sharjah FC", "Sharjah SC", "Sharjah Cultural Club", "Al Sharjah SC", "نادي الشارقة"]},
+      {"name": "Al Merrikh", "region": "arab", "aliases": ["المريخ السوداني", "Al Merreikh", "Al Merrikh SC", "Al Merreikh SC", "Al Merreikh Omdurman", "Al Merrikh Omdurman", "Al-Merikh", "El Merreikh", "المريخ", "المريخ أم درمان"]},
+      {"name": "Al Ahli Tripoli", "region": "arab", "aliases": ["الأهلي طرابلس", "Al Ahly Tripoli", "Al Ahli Tripoli SC", "Al Ahli Tripoli Club", "Ahli Tripoli", "Al Ahli Tripoli Libya", "أهلي طرابلس", "الأهلي الليبي"]}
+    ]
+  },
+  "liveTv": {
+    "enabled": true,
+    "title": "LIVE TV",
+    "play": "تشغيل",
+    "suggestedTitle": "قنوات مقترحة",
+    "suggestionLimit": 6,
+    "poster": "local:stadium",
+    "previewLabel": "معاينة تجريبية",
+    "rateUs": {
+      "enabled": true,
+      "image": "local:rate",
+      "url": "https://play.google.com/store/apps/details?id=com.ysn.arena",
+      "label": "قيّم التطبيق"
+    }
+  },
+  "categories": [
+    {
+      "path": "beIN SPORTS (1080P)",
+      "logo": ""
+    },
+    {
+      "path": "beIN SPORTS (720P)",
+      "logo": ""
+    },
+    {
+      "path": "beIN SPORTS (360P)",
+      "logo": ""
+    },
+    {
+      "path": "beIN SPORTS (244P)",
+      "logo": ""
+    },
+    {
+      "path": "beIN ENTERTAINMENT",
+      "logo": ""
+    },
+    {
+      "path": "ALKASS",
+      "logo": ""
+    },
+    {
+      "path": "ARABIC CHANNELS",
+      "logo": ""
+    },
+    {
+      "path": "Mdc CHANNELS",
+      "logo": ""
+    },
+    {
+      "path": "FRANCE CHANNELS",
+      "logo": ""
+    },
+    {
+      "path": "TURKISH CHANNELS",
+      "logo": ""
+    }
+  ],
+  "channels": [
+    {
+      "id": "sample00",
+      "name": "beIN SPORTS 1",
+      "category": "beIN SPORTS (1080P)",
+      "color": "#542889",
+      "logo": "local:bein1",
+      "quality": "1080P",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ],
+      "suggested": [
+        "sample01",
+        "sample02",
+        "sample03",
+        "sample04",
+        "sample05",
+        "sample10"
+      ]
+    },
+    {
+      "id": "sample01",
+      "name": "beIN SPORTS 2",
+      "category": "beIN SPORTS (1080P)",
+      "color": "#542889",
+      "logo": "local:bein2",
+      "quality": "1080P",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "sample02",
+      "name": "beIN SPORTS 3",
+      "category": "beIN SPORTS (1080P)",
+      "color": "#542889",
+      "logo": "local:bein3",
+      "quality": "1080P",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "sample03",
+      "name": "beIN SPORTS 4",
+      "category": "beIN SPORTS (1080P)",
+      "color": "#542889",
+      "logo": "local:bein4",
+      "quality": "1080P",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "sample04",
+      "name": "beIN SPORTS 5",
+      "category": "beIN SPORTS (1080P)",
+      "color": "#542889",
+      "logo": "local:bein5",
+      "quality": "1080P",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "sample05",
+      "name": "beIN SPORTS 6",
+      "category": "beIN SPORTS (1080P)",
+      "color": "#542889",
+      "logo": "local:bein6",
+      "quality": "1080P",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "sample10",
+      "name": "beIN SPORTS 7",
+      "category": "beIN SPORTS (1080P)",
+      "color": "#542889",
+      "logo": "local:bein7",
+      "quality": "1080P",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "sample11",
+      "name": "beIN SPORTS 8",
+      "category": "beIN SPORTS (1080P)",
+      "color": "#542889",
+      "logo": "local:bein8",
+      "quality": "1080P",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "sample12",
+      "name": "beIN SPORTS 9",
+      "category": "beIN SPORTS (1080P)",
+      "color": "#542889",
+      "logo": "local:bein9",
+      "quality": "1080P",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "bein-sports-1-720p",
+      "name": "beIN SPORTS 1",
+      "category": "beIN SPORTS (720P)",
+      "color": "#542889",
+      "logo": "local:bein1",
+      "quality": "720P",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "bein-sports-2-720p",
+      "name": "beIN SPORTS 2",
+      "category": "beIN SPORTS (720P)",
+      "color": "#542889",
+      "logo": "local:bein2",
+      "quality": "720P",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "bein-sports-3-720p",
+      "name": "beIN SPORTS 3",
+      "category": "beIN SPORTS (720P)",
+      "color": "#542889",
+      "logo": "local:bein3",
+      "quality": "720P",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "bein-sports-4-720p",
+      "name": "beIN SPORTS 4",
+      "category": "beIN SPORTS (720P)",
+      "color": "#542889",
+      "logo": "local:bein4",
+      "quality": "720P",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "bein-sports-5-720p",
+      "name": "beIN SPORTS 5",
+      "category": "beIN SPORTS (720P)",
+      "color": "#542889",
+      "logo": "local:bein5",
+      "quality": "720P",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "bein-sports-6-720p",
+      "name": "beIN SPORTS 6",
+      "category": "beIN SPORTS (720P)",
+      "color": "#542889",
+      "logo": "local:bein6",
+      "quality": "720P",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "bein-sports-7-720p",
+      "name": "beIN SPORTS 7",
+      "category": "beIN SPORTS (720P)",
+      "color": "#542889",
+      "logo": "local:bein7",
+      "quality": "720P",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "bein-sports-8-720p",
+      "name": "beIN SPORTS 8",
+      "category": "beIN SPORTS (720P)",
+      "color": "#542889",
+      "logo": "local:bein8",
+      "quality": "720P",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "bein-sports-9-720p",
+      "name": "beIN SPORTS 9",
+      "category": "beIN SPORTS (720P)",
+      "color": "#542889",
+      "logo": "local:bein9",
+      "quality": "720P",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "bein-sports-1-360p",
+      "name": "beIN SPORTS 1",
+      "category": "beIN SPORTS (360P)",
+      "color": "#542889",
+      "logo": "local:bein1",
+      "quality": "360P",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "bein-sports-2-360p",
+      "name": "beIN SPORTS 2",
+      "category": "beIN SPORTS (360P)",
+      "color": "#542889",
+      "logo": "local:bein2",
+      "quality": "360P",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "bein-sports-3-360p",
+      "name": "beIN SPORTS 3",
+      "category": "beIN SPORTS (360P)",
+      "color": "#542889",
+      "logo": "local:bein3",
+      "quality": "360P",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "bein-sports-4-360p",
+      "name": "beIN SPORTS 4",
+      "category": "beIN SPORTS (360P)",
+      "color": "#542889",
+      "logo": "local:bein4",
+      "quality": "360P",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "bein-sports-5-360p",
+      "name": "beIN SPORTS 5",
+      "category": "beIN SPORTS (360P)",
+      "color": "#542889",
+      "logo": "local:bein5",
+      "quality": "360P",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "bein-sports-6-360p",
+      "name": "beIN SPORTS 6",
+      "category": "beIN SPORTS (360P)",
+      "color": "#542889",
+      "logo": "local:bein6",
+      "quality": "360P",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "bein-sports-7-360p",
+      "name": "beIN SPORTS 7",
+      "category": "beIN SPORTS (360P)",
+      "color": "#542889",
+      "logo": "local:bein7",
+      "quality": "360P",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "bein-sports-8-360p",
+      "name": "beIN SPORTS 8",
+      "category": "beIN SPORTS (360P)",
+      "color": "#542889",
+      "logo": "local:bein8",
+      "quality": "360P",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "bein-sports-9-360p",
+      "name": "beIN SPORTS 9",
+      "category": "beIN SPORTS (360P)",
+      "color": "#542889",
+      "logo": "local:bein9",
+      "quality": "360P",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "bein-sports-1-244p",
+      "name": "beIN SPORTS 1",
+      "category": "beIN SPORTS (244P)",
+      "color": "#542889",
+      "logo": "local:bein1",
+      "quality": "244P",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "bein-sports-2-244p",
+      "name": "beIN SPORTS 2",
+      "category": "beIN SPORTS (244P)",
+      "color": "#542889",
+      "logo": "local:bein2",
+      "quality": "244P",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "bein-sports-3-244p",
+      "name": "beIN SPORTS 3",
+      "category": "beIN SPORTS (244P)",
+      "color": "#542889",
+      "logo": "local:bein3",
+      "quality": "244P",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "bein-sports-4-244p",
+      "name": "beIN SPORTS 4",
+      "category": "beIN SPORTS (244P)",
+      "color": "#542889",
+      "logo": "local:bein4",
+      "quality": "244P",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "bein-sports-5-244p",
+      "name": "beIN SPORTS 5",
+      "category": "beIN SPORTS (244P)",
+      "color": "#542889",
+      "logo": "local:bein5",
+      "quality": "244P",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "bein-sports-6-244p",
+      "name": "beIN SPORTS 6",
+      "category": "beIN SPORTS (244P)",
+      "color": "#542889",
+      "logo": "local:bein6",
+      "quality": "244P",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "bein-sports-7-244p",
+      "name": "beIN SPORTS 7",
+      "category": "beIN SPORTS (244P)",
+      "color": "#542889",
+      "logo": "local:bein7",
+      "quality": "244P",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "bein-sports-8-244p",
+      "name": "beIN SPORTS 8",
+      "category": "beIN SPORTS (244P)",
+      "color": "#542889",
+      "logo": "local:bein8",
+      "quality": "244P",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "bein-sports-9-244p",
+      "name": "beIN SPORTS 9",
+      "category": "beIN SPORTS (244P)",
+      "color": "#542889",
+      "logo": "local:bein9",
+      "quality": "244P",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "bein-movies-1",
+      "name": "beIN MOVIES 1",
+      "category": "beIN ENTERTAINMENT",
+      "color": "#542889",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "bein-movies-2",
+      "name": "beIN MOVIES 2",
+      "category": "beIN ENTERTAINMENT",
+      "color": "#542889",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "bein-movies-3",
+      "name": "beIN MOVIES 3",
+      "category": "beIN ENTERTAINMENT",
+      "color": "#542889",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "bein-movies-4",
+      "name": "beIN MOVIES 4",
+      "category": "beIN ENTERTAINMENT",
+      "color": "#542889",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "bein-drama-1",
+      "name": "beIN DRAMA 1",
+      "category": "beIN ENTERTAINMENT",
+      "color": "#542889",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "bein-drama-2",
+      "name": "beIN DRAMA 2",
+      "category": "beIN ENTERTAINMENT",
+      "color": "#542889",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "alkass-1",
+      "name": "ALKASS 1",
+      "category": "ALKASS",
+      "color": "#8A1538",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "alkass-2",
+      "name": "ALKASS 2",
+      "category": "ALKASS",
+      "color": "#8A1538",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "alkass-3",
+      "name": "ALKASS 3",
+      "category": "ALKASS",
+      "color": "#8A1538",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "alkass-4",
+      "name": "ALKASS 4",
+      "category": "ALKASS",
+      "color": "#8A1538",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "alkass-5",
+      "name": "ALKASS 5",
+      "category": "ALKASS",
+      "color": "#8A1538",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "alkass-6",
+      "name": "ALKASS 6",
+      "category": "ALKASS",
+      "color": "#8A1538",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "al-aoula",
+      "name": "Al Aoula",
+      "category": "ARABIC CHANNELS",
+      "color": "#006753",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "2m",
+      "name": "2M",
+      "category": "ARABIC CHANNELS",
+      "color": "#006753",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "arryadia",
+      "name": "Arryadia",
+      "category": "ARABIC CHANNELS",
+      "color": "#006753",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "al-maghribia",
+      "name": "Al Maghribia",
+      "category": "ARABIC CHANNELS",
+      "color": "#006753",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "medi1",
+      "name": "Medi 1 TV",
+      "category": "ARABIC CHANNELS",
+      "color": "#006753",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "al-jazeera",
+      "name": "Al Jazeera",
+      "category": "ARABIC CHANNELS",
+      "color": "#006753",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "al-arabiya",
+      "name": "Al Arabiya",
+      "category": "ARABIC CHANNELS",
+      "color": "#006753",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "abu-dhabi",
+      "name": "Abu Dhabi TV",
+      "category": "ARABIC CHANNELS",
+      "color": "#006753",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "dubai",
+      "name": "Dubai TV",
+      "category": "ARABIC CHANNELS",
+      "color": "#006753",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "mbc-1",
+      "name": "MBC 1",
+      "category": "MBC CHANNELS",
+      "color": "#A60021",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "mbc-2",
+      "name": "MBC 2",
+      "category": "MBC CHANNELS",
+      "color": "#A60021",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "mbc-3",
+      "name": "MBC 3",
+      "category": "MBC CHANNELS",
+      "color": "#A60021",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "mbc-4",
+      "name": "MBC 4",
+      "category": "MBC CHANNELS",
+      "color": "#A60021",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "mbc-5",
+      "name": "MBC 5",
+      "category": "MBC CHANNELS",
+      "color": "#A60021",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "mbc-action",
+      "name": "MBC ACTION",
+      "category": "MBC CHANNELS",
+      "color": "#A60021",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "mbc-max",
+      "name": "MBC MAX",
+      "category": "MBC CHANNELS",
+      "color": "#A60021",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "mbc-drama",
+      "name": "MBC DRAMA",
+      "category": "MBC CHANNELS",
+      "color": "#A60021",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "mbc-masr",
+      "name": "MBC MASR",
+      "category": "MBC CHANNELS",
+      "color": "#A60021",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "tf1",
+      "name": "TF1",
+      "category": "FRANCE CHANNELS",
+      "color": "#19477A",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "france-2",
+      "name": "France 2",
+      "category": "FRANCE CHANNELS",
+      "color": "#19477A",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "france-3",
+      "name": "France 3",
+      "category": "FRANCE CHANNELS",
+      "color": "#19477A",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "france-4",
+      "name": "France 4",
+      "category": "FRANCE CHANNELS",
+      "color": "#19477A",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "france-5",
+      "name": "France 5",
+      "category": "FRANCE CHANNELS",
+      "color": "#19477A",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "name": "M6",
+      "category": "FRANCE CHANNELS",
+      "color": "#19477A",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "arte",
+      "name": "ARTE",
+      "category": "FRANCE CHANNELS",
+      "color": "#19477A",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "tmc",
+      "name": "TMC",
+      "category": "FRANCE CHANNELS",
+      "color": "#19477A",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "bfmtv",
+      "name": "BFM TV",
+      "category": "FRANCE CHANNELS",
+      "color": "#19477A",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "trt-1",
+      "name": "TRT 1",
+      "category": "TURKISH CHANNELS",
+      "color": "#912333",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "trt-spor",
+      "name": "TRT SPOR",
+      "category": "TURKISH CHANNELS",
+      "color": "#912333",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "trt-haber",
+      "name": "TRT HABER",
+      "category": "TURKISH CHANNELS",
+      "color": "#912333",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "kanal-d",
+      "name": "Kanal D",
+      "category": "TURKISH CHANNELS",
+      "color": "#912333",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "show-tv",
+      "name": "Show TV",
+      "category": "TURKISH CHANNELS",
+      "color": "#912333",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "atv",
+      "name": "ATV",
+      "category": "TURKISH CHANNELS",
+      "color": "#912333",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "star-tv",
+      "name": "Star TV",
+      "category": "TURKISH CHANNELS",
+      "color": "#912333",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "tv8",
+      "name": "TV8",
+      "category": "TURKISH CHANNELS",
+      "color": "#912333",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    },
+    {
+      "id": "now-tr",
+      "name": "NOW",
+      "category": "TURKISH CHANNELS",
+      "color": "#912333",
+      "logo": "",
+      "quality": "",
+      "poster": "",
+      "servers": [
+        {
+          "name": "MP4",
+          "type": "mp4",
+          "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+        }
+      ]
+    }
+  ],
+  "worker": "https://ysntv-football-proxy.hamza-ysntv-2026.workers.dev",
+  "publicFallback": true,
+  "refreshSeconds": 60,
+  "defaultMatch": {
+    "enabled": true,
+    "servers": [
+      {
+        "name": "فيديو المعاينة",
+        "type": "mp4",
+        "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"
+      }
+    ]
+  },
+  "fixtures": [
+    {
+      "fixture_id": "1611466",
+      "match_label": "اسم المباراة",
+      "thumbnail": "local:stadium",
+      "channel": "",
+      "commentator": "",
+      "servers": [
+        {"name": "السيرفر 1", "type": "auto", "url": "https://live.notioncraft.studio/bein1/index.m3u8"},
+        {"name": "السيرفر 2", "type": "auto", "url": "https://a15.kora-plus.li/live/alwan1.m3u8?token=WGObDagSQpM6j9T66fmpUcouJx4&exp=1798045610"},
+        {"name": "السيرفر 3", "type": "auto", "url": "https://raw.githubusercontent.com/ringy9/AymaneTV/refs/heads/main/beim.mp4"}
+      ]
+    }
+  ],
+  "links": [],
+  "shareUrl": "https://play.google.com/store/apps/details?id=com.ysn.arena",
+  "serverFailover": {
+    "enabled": true,
+    "timeoutSeconds": 10,
+    "externalCheckSeconds": 4
+  },
+  "playerMode": "external",
+  "playerPackage": "com.ilyas.playerpro",
+  "announcement": {
+    "id": "",
+    "message": "",
+    "url": ""
+  },
+  "update": {
+    "code": 3,
+    "minimum": 1,
+    "url": ""
+  },
+  "ads": {
+    "enabled": false,
+    "banner": "ca-app-pub-3940256099942544/6300978111",
+    "interstitial": "ca-app-pub-3940256099942544/1033173712",
+    "every": 3,
+    "cooldownSeconds": 120
+  },
+  "viewType": 0,
+  "eventsOnly": false
+}
